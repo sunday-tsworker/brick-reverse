@@ -1,0 +1,601 @@
+{
+  "run_id": "20261203_163018_e7115ec5",
+  "timestamp": "2026-12-03T16:30:18.730964+07:00",
+  "input_params": {
+    "resolution": 24,
+    "mock_mode": false,
+    "filename": "600x450 (1).png",
+    "filenames": [
+      "600x450 (1).png",
+      "600x450 (2).png",
+      "600x450.png"
+    ],
+    "image_count": 3,
+    "views": [
+      "right",
+      "front",
+      "back"
+    ]
+  },
+  "latency_ms": {
+    "ai_step": 110220.74,
+    "voxel_step": 30315.73,
+    "total": 140538.41
+  },
+  "bom": [
+    {
+      "part_id": "3024",
+      "part_name": "Plate 1 x 1",
+      "color_id": 27,
+      "count": 82
+    },
+    {
+      "part_id": "3023",
+      "part_name": "Plate 1 x 2",
+      "color_id": 0,
+      "count": 74
+    },
+    {
+      "part_id": "3023",
+      "part_name": "Plate 1 x 2",
+      "color_id": 27,
+      "count": 59
+    },
+    {
+      "part_id": "3024",
+      "part_name": "Plate 1 x 1",
+      "color_id": 0,
+      "count": 47
+    },
+    {
+      "part_id": "3024",
+      "part_name": "Plate 1 x 1",
+      "color_id": 72,
+      "count": 43
+    },
+    {
+      "part_id": "3023",
+      "part_name": "Plate 1 x 2",
+      "color_id": 72,
+      "count": 35
+    },
+    {
+      "part_id": "3004",
+      "part_name": "Brick 1 x 2",
+      "color_id": 27,
+      "count": 34
+    },
+    {
+      "part_id": "3004",
+      "part_name": "Brick 1 x 2",
+      "color_id": 0,
+      "count": 33
+    },
+    {
+      "part_id": "3623",
+      "part_name": "Plate 1 x 3",
+      "color_id": 27,
+      "count": 28
+    },
+    {
+      "part_id": "4073",
+      "part_name": "Plate 1 x 1 Round",
+      "color_id": 4,
+      "count": 22
+    },
+    {
+      "part_id": "3040b",
+      "part_name": "Slope Brick 45 2 x 1",
+      "color_id": 27,
+      "count": 20
+    },
+    {
+      "part_id": "2412b",
+      "part_name": "Tile 1 x 2 Grille",
+      "color_id": 72,
+      "count": 18
+    },
+    {
+      "part_id": "3008",
+      "part_name": "Brick 1 x 8",
+      "color_id": 27,
+      "count": 18
+    },
+    {
+      "part_id": "3622",
+      "part_name": "Brick 1 x 3",
+      "color_id": 27,
+      "count": 18
+    },
+    {
+      "part_id": "3623",
+      "part_name": "Plate 1 x 3",
+      "color_id": 0,
+      "count": 18
+    },
+    {
+      "part_id": "3005",
+      "part_name": "Brick 1 x 1",
+      "color_id": 72,
+      "count": 16
+    },
+    {
+      "part_id": "3069b",
+      "part_name": "Tile 1 x 2",
+      "color_id": 0,
+      "count": 16
+    },
+    {
+      "part_id": "3005",
+      "part_name": "Brick 1 x 1",
+      "color_id": 0,
+      "count": 15
+    },
+    {
+      "part_id": "3005",
+      "part_name": "Brick 1 x 1",
+      "color_id": 27,
+      "count": 14
+    },
+    {
+      "part_id": "3037",
+      "part_name": "Slope Brick 45 2 x 4",
+      "color_id": 27,
+      "count": 14
+    },
+    {
+      "part_id": "3622",
+      "part_name": "Brick 1 x 3",
+      "color_id": 0,
+      "count": 14
+    },
+    {
+      "part_id": "3710",
+      "part_name": "Plate 1 x 4",
+      "color_id": 27,
+      "count": 14
+    },
+    {
+      "part_id": "3004",
+      "part_name": "Brick 1 x 2",
+      "color_id": 72,
+      "count": 13
+    },
+    {
+      "part_id": "3009",
+      "part_name": "Brick 1 x 6",
+      "color_id": 27,
+      "count": 13
+    },
+    {
+      "part_id": "3069b",
+      "part_name": "Tile 1 x 2",
+      "color_id": 27,
+      "count": 13
+    },
+    {
+      "part_id": "3623",
+      "part_name": "Plate 1 x 3",
+      "color_id": 72,
+      "count": 11
+    },
+    {
+      "part_id": "11477",
+      "part_name": "Slope Brick Curved 2 x 1",
+      "color_id": 27,
+      "count": 10
+    },
+    {
+      "part_id": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 0,
+      "count": 10
+    },
+    {
+      "part_id": "3023",
+      "part_name": "Plate 1 x 2",
+      "color_id": 2,
+      "count": 10
+    },
+    {
+      "part_id": "3024",
+      "part_name": "Plate 1 x 1",
+      "color_id": 2,
+      "count": 10
+    },
+    {
+      "part_id": "3622",
+      "part_name": "Brick 1 x 3",
+      "color_id": 72,
+      "count": 10
+    },
+    {
+      "part_id": "3710",
+      "part_name": "Plate 1 x 4",
+      "color_id": 0,
+      "count": 10
+    },
+    {
+      "part_id": "61409",
+      "part_name": "Slope Brick 18 2 x 1 Grille",
+      "color_id": 72,
+      "count": 10
+    },
+    {
+      "part_id": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 27,
+      "count": 9
+    },
+    {
+      "part_id": "24201",
+      "part_name": "Slope Brick Curved 2 x 1 Inverted",
+      "color_id": 0,
+      "count": 8
+    },
+    {
+      "part_id": "3665",
+      "part_name": "Slope Brick 45 2 x 1 Inverted",
+      "color_id": 27,
+      "count": 8
+    },
+    {
+      "part_id": "3666",
+      "part_name": "Plate 1 x 6",
+      "color_id": 72,
+      "count": 8
+    },
+    {
+      "part_id": "2431",
+      "part_name": "Tile 1 x 4",
+      "color_id": 27,
+      "count": 7
+    },
+    {
+      "part_id": "3005",
+      "part_name": "Brick 1 x 1",
+      "color_id": 2,
+      "count": 6
+    },
+    {
+      "part_id": "3460",
+      "part_name": "Plate 1 x 8",
+      "color_id": 0,
+      "count": 6
+    },
+    {
+      "part_id": "3666",
+      "part_name": "Plate 1 x 6",
+      "color_id": 0,
+      "count": 6
+    },
+    {
+      "part_id": "3710",
+      "part_name": "Plate 1 x 4",
+      "color_id": 72,
+      "count": 6
+    },
+    {
+      "part_id": "4287",
+      "part_name": "Slope Brick 33 3 x 1 Inverted",
+      "color_id": 0,
+      "count": 6
+    },
+    {
+      "part_id": "47457",
+      "part_name": "Slope Brick Curved 2 x 2 x 2/3",
+      "color_id": 72,
+      "count": 6
+    },
+    {
+      "part_id": "50950",
+      "part_name": "Slope Brick Curved 3 x 1",
+      "color_id": 27,
+      "count": 6
+    },
+    {
+      "part_id": "3009",
+      "part_name": "Brick 1 x 6",
+      "color_id": 72,
+      "count": 5
+    },
+    {
+      "part_id": "3039",
+      "part_name": "Slope Brick 45 2 x 2",
+      "color_id": 27,
+      "count": 5
+    },
+    {
+      "part_id": "24201",
+      "part_name": "Slope Brick Curved 2 x 1 Inverted",
+      "color_id": 27,
+      "count": 4
+    },
+    {
+      "part_id": "24201",
+      "part_name": "Slope Brick Curved 2 x 1 Inverted",
+      "color_id": 72,
+      "count": 4
+    },
+    {
+      "part_id": "29120",
+      "part_name": "Slope Brick Curved 2 x 1 Wedge Left",
+      "color_id": 27,
+      "count": 4
+    },
+    {
+      "part_id": "3004",
+      "part_name": "Brick 1 x 2",
+      "color_id": 2,
+      "count": 4
+    },
+    {
+      "part_id": "3008",
+      "part_name": "Brick 1 x 8",
+      "color_id": 0,
+      "count": 4
+    },
+    {
+      "part_id": "3008",
+      "part_name": "Brick 1 x 8",
+      "color_id": 72,
+      "count": 4
+    },
+    {
+      "part_id": "3024",
+      "part_name": "Plate 1 x 1",
+      "color_id": 4,
+      "count": 4
+    },
+    {
+      "part_id": "3623",
+      "part_name": "Plate 1 x 3",
+      "color_id": 2,
+      "count": 4
+    },
+    {
+      "part_id": "3665",
+      "part_name": "Slope Brick 45 2 x 1 Inverted",
+      "color_id": 0,
+      "count": 4
+    },
+    {
+      "part_id": "3665",
+      "part_name": "Slope Brick 45 2 x 1 Inverted",
+      "color_id": 72,
+      "count": 4
+    },
+    {
+      "part_id": "6581",
+      "part_name": "Tyre 20/40 x 33",
+      "color_id": 0,
+      "count": 4
+    },
+    {
+      "part_id": "6582",
+      "part_name": "Wheel Rim 20 x 33",
+      "color_id": 71,
+      "count": 4
+    },
+    {
+      "part_id": "2431",
+      "part_name": "Tile 1 x 4",
+      "color_id": 0,
+      "count": 3
+    },
+    {
+      "part_id": "3460",
+      "part_name": "Plate 1 x 8",
+      "color_id": 72,
+      "count": 3
+    },
+    {
+      "part_id": "47457",
+      "part_name": "Slope Brick Curved 2 x 2 x 2/3",
+      "color_id": 27,
+      "count": 3
+    },
+    {
+      "part_id": "88930",
+      "part_name": "Slope Brick Curved 4 x 2 No Studs",
+      "color_id": 27,
+      "count": 3
+    },
+    {
+      "part_id": "11477",
+      "part_name": "Slope Brick Curved 2 x 1",
+      "color_id": 2,
+      "count": 2
+    },
+    {
+      "part_id": "2412b",
+      "part_name": "Tile 1 x 2 Grille",
+      "color_id": 0,
+      "count": 2
+    },
+    {
+      "part_id": "24307",
+      "part_name": "Plate 2 x 2 Wing Left",
+      "color_id": 0,
+      "count": 2
+    },
+    {
+      "part_id": "3009",
+      "part_name": "Brick 1 x 6",
+      "color_id": 0,
+      "count": 2
+    },
+    {
+      "part_id": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 2,
+      "count": 2
+    },
+    {
+      "part_id": "3010",
+      "part_name": "Brick 1 x 4",
+      "color_id": 72,
+      "count": 2
+    },
+    {
+      "part_id": "3020",
+      "part_name": "Plate 2 x 4",
+      "color_id": 0,
+      "count": 2
+    },
+    {
+      "part_id": "3021",
+      "part_name": "Plate 2 x 3",
+      "color_id": 0,
+      "count": 2
+    },
+    {
+      "part_id": "3022",
+      "part_name": "Plate 2 x 2",
+      "color_id": 0,
+      "count": 2
+    },
+    {
+      "part_id": "3034",
+      "part_name": "Plate 2 x 8",
+      "color_id": 27,
+      "count": 2
+    },
+    {
+      "part_id": "3038",
+      "part_name": "Slope Brick 45 2 x 3",
+      "color_id": 27,
+      "count": 2
+    },
+    {
+      "part_id": "3040b",
+      "part_name": "Slope Brick 45 2 x 1",
+      "color_id": 72,
+      "count": 2
+    },
+    {
+      "part_id": "3069b",
+      "part_name": "Tile 1 x 2",
+      "color_id": 2,
+      "count": 2
+    },
+    {
+      "part_id": "3622",
+      "part_name": "Brick 1 x 3",
+      "color_id": 4,
+      "count": 2
+    },
+    {
+      "part_id": "3623",
+      "part_name": "Plate 1 x 3",
+      "color_id": 4,
+      "count": 2
+    },
+    {
+      "part_id": "3659",
+      "part_name": "Arch 1 x 4",
+      "color_id": 2,
+      "count": 2
+    },
+    {
+      "part_id": "3659",
+      "part_name": "Arch 1 x 4",
+      "color_id": 27,
+      "count": 2
+    },
+    {
+      "part_id": "61409",
+      "part_name": "Slope Brick 18 2 x 1 Grille",
+      "color_id": 0,
+      "count": 2
+    },
+    {
+      "part_id": "63864",
+      "part_name": "Tile 1 x 3",
+      "color_id": 0,
+      "count": 2
+    },
+    {
+      "part_id": "63864",
+      "part_name": "Tile 1 x 3",
+      "color_id": 27,
+      "count": 2
+    },
+    {
+      "part_id": "88930",
+      "part_name": "Slope Brick Curved 4 x 2 No Studs",
+      "color_id": 72,
+      "count": 2
+    },
+    {
+      "part_id": "3008",
+      "part_name": "Brick 1 x 8",
+      "color_id": 2,
+      "count": 1
+    },
+    {
+      "part_id": "3009",
+      "part_name": "Brick 1 x 6",
+      "color_id": 2,
+      "count": 1
+    },
+    {
+      "part_id": "3020",
+      "part_name": "Plate 2 x 4",
+      "color_id": 72,
+      "count": 1
+    },
+    {
+      "part_id": "3022",
+      "part_name": "Plate 2 x 2",
+      "color_id": 27,
+      "count": 1
+    },
+    {
+      "part_id": "3031",
+      "part_name": "Plate 4 x 4",
+      "color_id": 0,
+      "count": 1
+    },
+    {
+      "part_id": "3460",
+      "part_name": "Plate 1 x 8",
+      "color_id": 27,
+      "count": 1
+    },
+    {
+      "part_id": "3666",
+      "part_name": "Plate 1 x 6",
+      "color_id": 27,
+      "count": 1
+    },
+    {
+      "part_id": "3795",
+      "part_name": "Plate 2 x 6",
+      "color_id": 0,
+      "count": 1
+    },
+    {
+      "part_id": "4162",
+      "part_name": "Tile 1 x 8",
+      "color_id": 0,
+      "count": 1
+    },
+    {
+      "part_id": "4162",
+      "part_name": "Tile 1 x 8",
+      "color_id": 27,
+      "count": 1
+    }
+  ],
+  "stats": {
+    "total_bricks": 976,
+    "dimensions_studs": {
+      "x": 24,
+      "y_plates": 68,
+      "z": 16
+    }
+  },
+  "status": "success",
+  "error_traceback": null
+}

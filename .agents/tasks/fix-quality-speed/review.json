@@ -1,0 +1,14 @@
+{
+  "verdict": "APPROVED",
+  "findings": [
+    {"severity": "LOW", "confidence": "confirmed", "label": "Cold first request still ~75 s, report misattributes it", "detail": "ai_step 58.7 s is measured after the preload wait, so it is first-inference cost, not model load. Add a dummy TripoSR forward to preload, or correct the report text. The ~14.5 s gap between ai_step+voxel_step and total is the preload wait, not unhidden segmentation."},
+    {"severity": "LOW", "confidence": "likely", "label": "No net gain from overlapping segmentation and TripoSR on MPS", "detail": "Warm total 8.9-9.4 s vs 9.3 s sum of isolated stages; segmentation slows 4.6 to 6.3 s under contention. Do not cite overlap as a speed win without an A/B run."},
+    {"severity": "LOW", "confidence": "possible", "label": "_FOREGROUND_CACHE unlocked with FIFO eviction", "detail": "Two concurrent /api/convert requests can race on pop(next(iter(...))) and surface as a 500. Add a lock."},
+    {"severity": "LOW", "confidence": "likely", "label": "TripoSR inference not serialized across requests", "detail": "Only segmentation holds _SEGMENTATION_LOCK; overlapping requests run two TripoSR passes on MPS, untested. Consider serializing image_to_glb for provider=local."},
+    {"severity": "LOW", "confidence": "possible", "label": "Preload-wait timeout opens a double-load window", "detail": "After 900 s the request proceeds while preload may still be loading unguarded _CLIPSEG_CACHE / _LOCAL_TRIPOSR_CACHE. Fail the request or document it."},
+    {"severity": "LOW", "confidence": "possible", "label": "dh <= 50 in _is_dark_shade_of_dominant applies to all hues", "detail": "Only the effective-count change is gated to hue 100..140. Add a negative test for a non-Lime dominant body with a dark neighbouring-hue accent."},
+    {"severity": "LOW", "confidence": "confirmed", "label": "Model 14 studs wide vs ~7 in photos", "detail": "Known and out of scope (Q5 width snap). Track as next quality item."},
+    {"severity": "LOW", "confidence": "possible", "label": "Side-view aspect threshold margin ~6%", "detail": "Real side photo is 1.92 vs 1.8 cut; a cropped side photo would be classed oblique/top. Check more side photos or add tolerance."}
+  ],
+  "reviewDoc": "/Users/do_thanh_son/Downloads/unbrick/brick-reverse-ai/.agents/tasks/fix-quality-speed/review.md"
+}

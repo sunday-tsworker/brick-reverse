@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+.next/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# 3D Artifacts & Models
+*.glb
+*.obj
+
+# LDraw library assets (keep .gitkeep)
+frontend/public/ldraw/*
+!frontend/public/ldraw/.gitkeep
+
+# Debug Run Artifacts
+debug_runs/
+
+# Keep test fixture meshes (needed by tests when the project moves via git)
+!tests/fixtures/
+!tests/fixtures/**/*.glb

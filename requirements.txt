@@ -1,0 +1,29 @@
+# Backend (FastAPI & ASGI Server)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+pydantic>=2.0.0
+
+# Engine (3D Mesh Voxelization, Greedy Meshing & LDraw Export)
+numpy>=2.0.0
+scipy>=1.13.0
+trimesh>=4.4.0
+pillow>=10.4.0
+
+# AI Pipeline & HTTP Utilities
+httpx>=0.27.0
+python-dotenv>=1.0.0
+gradio_client>=1.0.0
+truststore>=0.10.0
+
+# Optional Local 3D Inference (TripoSR on Apple Silicon MPS / CPU)
+torch>=2.4.0
+transformers>=4.40.0
+einops>=0.7.0
+omegaconf>=2.3.0
+scikit-image>=0.23.0
+rembg>=2.0.50
+onnxruntime>=1.18.0
+
+# Testing
+pytest>=8.0.0

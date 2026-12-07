@@ -1,0 +1,3 @@
+# Dev-only dependencies (install into .venv; not needed in production)
+pytest-xdist>=3.8
+pytest-testmon>=2.4

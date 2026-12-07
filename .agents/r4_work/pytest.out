@@ -1,0 +1,15 @@
+........................................................................ [ 50%]
+........................................................................ [100%]
+=============================== warnings summary ===============================
+ai-pipeline/test_mesh_generator.py: 48 warnings
+  /Users/do_thanh_son/Downloads/unbrick/brick-reverse-ai/.venv/lib/python3.13/site-packages/skimage/measure/_marching_cubes_lewiner.py:237: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+  As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+    ar.shape = shape
+
+ai-pipeline/test_mesh_generator.py::test_local_triposr_provider_and_torchmcubes_shim
+  /Users/do_thanh_son/Downloads/unbrick/brick-reverse-ai/.venv/lib/python3.13/site-packages/skimage/measure/_marching_cubes_lewiner.py:213: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+  As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+    faces.shape = -1, 3
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+144 passed, 49 warnings in 64.81s (0:01:04)

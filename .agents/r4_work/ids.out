@@ -1,0 +1,9 @@
+51 [(('5091', 'tile'), 9), (('7835', 'slope'), 7), (('6107', 'brick'), 5), (('5849', 'curved_slope'), 5), (('3069a', 'tile'), 4), (('7825', 'slope'), 4), (('35787', 'tile'), 3), (('3388', 'slope'), 3), (('32739', 'slope'), 2), (('79757', 'curved_slope'), 2), (('30925', 'plate'), 2), (('10314', 'curved_slope'), 2), (('60583b', 'brick'), 2), (('14413', 'brick'), 2), (('42023', 'inverted_slope'), 2), (('4460b', 'slope'), 2), (('6056', 'brick'), 2), (('7126', 'curved_slope'), 1), (('80178', 'curved_slope'), 1), (('78522', 'curved_slope'), 1), (('39739', 'tile'), 1), (('27263', 'tile'), 1), (('3504', 'slope'), 1), (('54824', 'light'), 1), (('98549', 'tile'), 1), (('2467', 'panel'), 1), (('32802', 'inverted_slope'), 1), (('11002', 'plate'), 1), (('12818', 'panel'), 1), (('3685', 'slope'), 1), (('60583a', 'brick'), 1), (('2454a', 'brick'), 1), (('2453b', 'brick'), 1), (('3009', 'brick'), 1), (('3839b', 'plate'), 1), (('90498', 'tile'), 1), (('14418', 'plate'), 1), (('2345', 'panel'), 1), (('3477', 'round'), 1), (('4569', 'slope'), 1), (('22388', 'slope'), 1), (('8235', 'curved_slope'), 1), (('3049b', 'inverted_slope'), 1), (('37352', 'curved_slope'), 1), (('65617', 'curved_slope'), 1), (('7652', 'curved_slope'), 1), (('14419', 'plate'), 1), (('50949', 'plate'), 1), (('5095', 'curved_slope'), 1), (('80177', 'curved_slope'), 1), (('7821', 'curved_slope'), 1)]
+Traceback (most recent call last):
+  File "/Users/do_thanh_son/Downloads/unbrick/brick-reverse-ai/.agents/r4_work/ids.py", line 8, in <module>
+    print(sorted(k for k in cat.parts if k in {x['matched_part_id'] for x in h}))
+          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/do_thanh_son/Downloads/unbrick/brick-reverse-ai/.agents/r4_work/ids.py", line 8, in <genexpr>
+    print(sorted(k for k in cat.parts if k in {x['matched_part_id'] for x in h}))
+                                               ~^^^^^^^^^^^^^^^^^^^
+KeyError: 'matched_part_id'

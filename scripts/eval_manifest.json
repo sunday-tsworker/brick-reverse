@@ -1,0 +1,14 @@
+{
+  "cases": [
+    {
+      "name": "yellow_car",
+      "images": [
+        "tests/fixtures/yellow_car/01_input_01.png",
+        "tests/fixtures/yellow_car/01_input_02.png",
+        "tests/fixtures/yellow_car/01_input_03.png"
+      ],
+      "views": ["right", "front", "back"],
+      "resolution": 24
+    }
+  ]
+}

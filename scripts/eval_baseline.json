@@ -1,0 +1,60 @@
+{
+  "default/yellow_car": {
+    "distinct_parts": 38,
+    "total_parts": 247,
+    "small_plate_share": 0.4413,
+    "color_shares": {
+      "14": 0.794,
+      "72": 0.077,
+      "0": 0.053,
+      "28": 0.049,
+      "71": 0.024,
+      "40": 0.004
+    },
+    "top_parts": [
+      [
+        "3023",
+        48
+      ],
+      [
+        "3024",
+        44
+      ],
+      [
+        "3623",
+        17
+      ],
+      [
+        "2431",
+        14
+      ],
+      [
+        "3710",
+        13
+      ],
+      [
+        "63864",
+        8
+      ],
+      [
+        "3022",
+        7
+      ],
+      [
+        "11208",
+        6
+      ]
+    ],
+    "dims_studs": {
+      "x": 8,
+      "y_plates": 17,
+      "z": 24
+    },
+    "hints_count": 180,
+    "uncertain_share": 0.5722,
+    "parts_checked": 235,
+    "brick_overlaps": 0,
+    "wheels": 6,
+    "wheel_cyl_hits": 0
+  }
+}
